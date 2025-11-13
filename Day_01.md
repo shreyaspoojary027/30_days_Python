@@ -1,7 +1,6 @@
 # 1st_Day_Challenge
 
-### Q1.Given a list of numbers, find the sum of even numbers only.
-### nums = [12, 15, 18, 21, 24, 27]
+#### Q1.Given a list of numbers, find the sum of even numbers only.  nums = [12, 15, 18, 21, 24, 27]
 ```Python
 nums = [12, 15, 18, 21, 24, 27]
 
